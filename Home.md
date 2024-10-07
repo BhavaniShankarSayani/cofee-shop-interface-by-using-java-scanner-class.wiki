@@ -1,0 +1,2 @@
+Welcome to the coffee-shop-interface-by-using-java-scanner-class wiki!
+The "Coffee Shop Interface" is a Java-based command-line application that simulates a coffee shop ordering system. Utilizing the Java Scanner class for input handling, this project allows users to interactively select coffee types, customize orders, and calculate totals. It serves as an educational tool for understanding Java programming concepts, including user input, data structures, and basic control flow.
